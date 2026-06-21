@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "noEmit": false,
+    "outDir": "dist-electron",
+    "rootDir": "src",
+    "jsx": "react-jsx",
+    "types": ["node", "electron"]
+  },
+  "include": ["src/electron/**/*.ts", "src/electron/**/*.cts", "src/shared/**/*.ts"],
+  "exclude": ["src/**/*.bak.ts"]
+}
